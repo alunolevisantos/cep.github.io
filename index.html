@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Painel de Informações</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meu Painel de Informações</h1>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Buscador de Endereço por CEP</h2>
+            <div class="input-group">
+                <input type="text" id="cep-input" placeholder="Digite um CEP (só números)">
+                <button id="cep-btn">Buscar CEP</button>
+            </div>
+            <div id="endereco-resultado" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h2>Buscador de Informações do País</h2>
+            <div class="input-group">
+                <input type="text" id="pais-input" placeholder="Digite o nome de um país (em inglês)"> 
+                <button id="pais-btn">Buscar País</button>
+            </div>
+            <div id="pais-resultado" class="resultado"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
